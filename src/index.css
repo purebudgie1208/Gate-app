@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 font-sans antialiased;
+  }
+  ::-webkit-scrollbar {
+    @apply w-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+}
+
+@layer utilities {
+  .text-danger { @apply text-red-400; }
+  .text-warning { @apply text-amber-400; }
+  .text-healthy { @apply text-green-400; }
+  .text-info { @apply text-cyan-400; }
+
+  .border-danger { @apply border-red-500/40; }
+  .border-warning { @apply border-amber-500/40; }
+  .border-healthy { @apply border-green-500/40; }
+  .border-info { @apply border-cyan-500/40; }
+
+  .bg-danger { @apply bg-red-500/10; }
+  .bg-warning { @apply bg-amber-500/10; }
+  .bg-healthy { @apply bg-green-500/10; }
+  .bg-info { @apply bg-cyan-500/10; }
+}
