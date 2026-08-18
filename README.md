@@ -34,8 +34,8 @@ A comprehensive GATE (Graduate Aptitude Test in Engineering) exam preparation ap
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/gate-war-room.git
-   cd gate-war-room
+   git clone https://github.com/purebudgie1208/Gate-app
+   cd Gate-app
    ```
 
 2. **Install dependencies**
